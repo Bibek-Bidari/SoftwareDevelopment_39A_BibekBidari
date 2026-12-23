@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_profile_acitivity">ProfileAcitivity</string>
+    <string name="title_activity_soptify">Soptify</string>
+    <string name="title_activity_card">Card</string>
+    <string name="title_activity_registration">RegistrationActivity</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_activity_res_qregistration_page">ResQ_RegistrationPage</string>
+    <string name="title_activity_resq_regiatration_page">ResqRegiatrationPage</string>
+    <string name="title_activity_report_accident_page">ReportAccidentPage</string>
+    <string name="title_activity_gps_detection_page">GpsDetectionPage</string>
+    <string name="title_activity_try1">try1</string>
+    <string name="title_activity_supervisor_registration">SupervisorRegistration</string>
+    <string name="title_activity_login2">LoginActivity2</string>
+    <string name="title_activity_add_producr">AddProducrActivity</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_profile_body">ProfileBody</string>
+</resources>
